@@ -1,0 +1,15 @@
+# =========================
+# Bazel Build Outputs
+# =========================
+bazel-*
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+
+# Bazel symlink directories (Windows)
+bazel-SampleBazelProject
+bazel-SampleBazelProject.exe
+
+
+
+
